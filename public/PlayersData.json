@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "country": "India",
+    "role": "All-Rounder",
+    "rating": 95,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 500,
+    "image": "https://i.ibb.co.com/Mxd20HgD/164-compress.avif"
+  },
+  {
+    "id": 2,
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "role": "Batsman",
+    "rating": 92,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 800,
+    "image": "https://i.ibb.co.com/hxQTjjsC/b7a07a5f55f2558725a6f82e676366c9.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Joe Root",
+    "country": "England",
+    "role": "Batsman",
+    "rating": 90,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 1000,
+    "image": "https://i.ibb.co.com/LD5CZZF7/177.avif"
+  },
+  {
+    "id": 4,
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "role": "Batsman",
+    "rating": 91,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 2000,
+    "image": "https://i.ibb.co.com/sJHnf4F8/images.webp"
+  },
+  {
+    "id": 5,
+    "name": "Ben Stokes",
+    "country": "England",
+    "role": "All-Rounder",
+    "rating": 93,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 2500,
+    "image": "https://i.ibb.co.com/vvdDGkLv/10129.webp"
+  },
+  {
+    "id": 6,
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "rating": 94,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 1500,
+    "image": "https://i.ibb.co.com/ZztyF6VS/Shakib-Al-Hasan0050.jpg"
+  }
+]

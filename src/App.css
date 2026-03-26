@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+body{
+    font-family: "Sora", sans-serif;
+}
+
+.neon-button {
+  /* Colors & Sizing */
+  background-color: #dfff2e; 
+  color: #000000;
+  padding: 12px 30px;
+  font-family: sans-serif;
+  font-weight: bold;
+  font-size: 18px;
+  
+  /* Shape & Border */
+  border-radius: 15px;
+  cursor: pointer;
+  
+  /* The "Double Border" Effect */
+  /* 1. The inner black gap is created by a thick dark border */
+  border: 4px solid #1a1a1a;
+  
+  /* 2. The outer glow and thin green line are created with box-shadows */
+  /* Format: [outer stroke] , [diffuse glow] */
+  box-shadow: 
+    0 0 0 2px #dfff2e, 
+    0 0 15px rgba(223, 255, 46, 0.6);
+    
+  transition: transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect for a bit of life */
+.neon-button:hover {
+  box-shadow: 
+    0 0 0 2px #dfff2e, 
+    0 0 25px rgba(223, 255, 46, 0.9);
+  transform: scale(1.02);
+}
+
+.neon-button:active {
+  transform: scale(0.98);
+}
