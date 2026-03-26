@@ -34,7 +34,7 @@ const PlayerAvailable = ({
         <img
           src={image}
           alt=""
-          className="w-full h-56 object-cover rounded-xl"
+          className="w-full h-56 object-contain rounded-xl"
         />
 
         {/* Name */}
